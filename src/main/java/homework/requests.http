@@ -1,0 +1,19 @@
+### получить все курсы
+GET http://localhost:8080/currency/rates
+Accept: application/json
+
+
+### получить курс доллара
+GET http://localhost:8080/currency/rates/USD
+Accept: application/json
+
+
+### Конвертация из USD в RUB (проверил через терминал, так как в моей версии IDEA не поддкрживает HTTP Client)
+POST http://localhost:8080/currency/convert
+Content-Type: application/json
+
+{
+    "from": "USD",
+    "to": "RUB",
+    "amount": 100
+}
